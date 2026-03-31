@@ -1,0 +1,171 @@
+<section class="page2-shell">
+  <div class="page2-head">
+    <div>
+      <h2>Página 2.0</h2>
+      <p>Base nueva del módulo Página, separada y lista para crecer sin romper la TPV.</p>
+    </div>
+    <div class="page2-actions">
+      <button class="btn btn-sec" id="page2ResetBtn" type="button">Restablecer</button>
+      <button class="btn" id="page2SaveBtn" type="button">Guardar cambios</button>
+    </div>
+  </div>
+
+  <div class="page2-grid">
+    <aside class="page2-editor card">
+      <div class="page2-tabs" id="page2Tabs">
+        <button class="page2-tab active" data-tab="general" type="button">General</button>
+        <button class="page2-tab" data-tab="banners" type="button">Banners</button>
+        <button class="page2-tab" data-tab="catalogo" type="button">Catálogo</button>
+        <button class="page2-tab" data-tab="categorias" type="button">Categorías</button>
+        <button class="page2-tab" data-tab="promociones" type="button">Promociones</button>
+        <button class="page2-tab" data-tab="contacto" type="button">Contacto</button>
+        <button class="page2-tab" data-tab="exportacion" type="button">Exportación</button>
+      </div>
+
+      <div class="page2-panels">
+        <div class="page2-panel active" data-panel="general">
+          <div class="form-grid two-col">
+            <label>
+              Nombre del negocio
+              <input class="input" id="page2BusinessName" placeholder="Dinamita Gym">
+            </label>
+            <label>
+              Frase principal
+              <input class="input" id="page2Tagline" placeholder="Explota tu potencial">
+            </label>
+            <label class="full">
+              Texto de bienvenida
+              <textarea class="input" id="page2WelcomeText" rows="3" placeholder="Entrena, mejora y crece con nosotros."></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="page2-panel" data-panel="banners">
+          <div class="form-grid two-col">
+            <label>
+              Banner principal
+              <input class="input" id="page2HeroImage" placeholder="https://... o sube una imagen">
+              <input class="input page2-fileInput" id="page2HeroImageFile" type="file" accept="image/*">
+              <div class="page2-bannerTools">
+                <button class="page2-btnMini" id="page2HeroClearBtn" type="button">Quitar imagen</button>
+                <span class="page2-muted">Ajuste automático al banner</span>
+              </div>
+              <div class="page2-bannerPreviewWrap">
+                <div class="page2-bannerPreview" id="page2HeroImagePreview">Sin imagen</div>
+              </div>
+            </label>
+            <label>
+              Banner secundario
+              <input class="input" id="page2SecondaryImage" placeholder="https://... o sube una imagen">
+              <input class="input page2-fileInput" id="page2SecondaryImageFile" type="file" accept="image/*">
+              <div class="page2-bannerTools">
+                <button class="page2-btnMini" id="page2SecondaryClearBtn" type="button">Quitar imagen</button>
+                <span class="page2-muted">Ajuste automático al banner</span>
+              </div>
+              <div class="page2-bannerPreviewWrap">
+                <div class="page2-bannerPreview page2-bannerPreview--secondary" id="page2SecondaryImagePreview">Sin imagen</div>
+              </div>
+            </label>
+          </div>
+          <p class="page2-note">Puedes subir imágenes desde tu dispositivo. Se ajustan solas al espacio del banner manteniendo proporción.</p>
+        </div>
+
+        <div class="page2-panel" data-panel="catalogo">
+          <div class="form-grid two-col">
+            <label>
+              Productos destacados visibles
+              <input class="input" id="page2FeaturedLimit" type="number" min="1" max="24" value="6">
+            </label>
+            <label>
+              Productos catálogo visibles
+              <input class="input" id="page2CatalogLimit" type="number" min="1" max="120" value="12">
+            </label>
+            <label>
+              Lo más vendido visibles
+              <input class="input" id="page2MostSoldLimit" type="number" min="1" max="24" value="6">
+            </label>
+            <label>
+              Nuevos productos visibles
+              <input class="input" id="page2NewLimit" type="number" min="1" max="24" value="6">
+            </label>
+          </div>
+          <p class="page2-note">El catálogo ya toma tus productos reales. Aquí controlas cuántos se ven en cada bloque.</p>
+        </div>
+
+        <div class="page2-panel" data-panel="categorias">
+          <div class="form-grid">
+            <label>
+              Categorías principales (separadas por coma)
+              <input class="input" id="page2Categories" placeholder="Suplementos, Bebidas, Accesorios, Membresías">
+            </label>
+          </div>
+        </div>
+
+        <div class="page2-panel" data-panel="promociones">
+          <div class="form-grid">
+            <label>
+              Título de promoción
+              <input class="input" id="page2PromoTitle" placeholder="Promoción de la semana">
+            </label>
+            <label>
+              Texto de promoción
+              <textarea class="input" id="page2PromoText" rows="3" placeholder="2x1 en membresías seleccionadas"></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="page2-panel" data-panel="contacto">
+          <div class="form-grid two-col">
+            <label>
+              WhatsApp
+              <input class="input" id="page2Whatsapp" placeholder="5512345678">
+            </label>
+            <label>
+              Teléfono visible
+              <input class="input" id="page2Phone" placeholder="55 1234 5678">
+            </label>
+            <label class="full">
+              Dirección
+              <input class="input" id="page2Address" placeholder="Dirección del negocio">
+            </label>
+            <label>
+              Facebook
+              <input class="input" id="page2Facebook" placeholder="https://facebook.com/...">
+            </label>
+            <label>
+              Instagram
+              <input class="input" id="page2Instagram" placeholder="https://instagram.com/...">
+            </label>
+          </div>
+        </div>
+
+        <div class="page2-panel" data-panel="exportacion">
+          <div class="page2-export card-soft">
+            <strong>Página 2.0 — Exportación estable</strong>
+            <p>Descarga tu página con catálogo, carrito y botones de WhatsApp funcionales.</p>
+            <div class="page2-exportActions">
+              <button class="btn" id="page2ExportHtmlBtn" type="button">Descargar página HTML</button>
+              <button class="btn btn-sec" id="page2ExportJsonBtn" type="button">Descargar JSON</button>
+              <button class="btn btn-sec" id="page2ImportJsonBtn" type="button">Subir JSON</button>
+              <input id="page2ImportJsonFile" type="file" accept="application/json,.json" hidden>
+            </div>
+            <ul class="page2-checks">
+              <li>Catálogo conectado a la TPV</li>
+              <li>Carrito funcional</li>
+              <li>WhatsApp en productos, hero, contacto y carrito</li>
+              <li>Página autónoma lista para pruebas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="page2-previewWrap card">
+      <div class="page2-previewHead">
+        <h3>Vista previa modular</h3>
+        <span class="badge">Base estable</span>
+      </div>
+      <div id="page2Preview" class="page2-preview"></div>
+    </section>
+  </div>
+</section>
